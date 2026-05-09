@@ -1,0 +1,28 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local data/cache can grow quickly and may contain downloaded market data.
+data/cache/*
+!data/cache/.gitkeep
+
+# Keep generated sample data small and reproducible; avoid accidental big dumps.
+data/raw/
+data/*.csv
+*.parquet
+*.feather
+*.h5
+
+# Temporary files and local outputs.
+tmp/
+*.tmp
+*.log
+
+# OS/editor files.
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
